@@ -1,0 +1,34 @@
+# Virtual environment — never upload this
+venv/
+env/
+
+# Data files — too large for GitHub
+data/raw/
+data/processed/
+data/features/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model files (large)
+*.pkl
+*.pt
+*.h5
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables (passwords, API keys)
+.env
